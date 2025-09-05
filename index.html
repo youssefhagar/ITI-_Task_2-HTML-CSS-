@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>J00 | Cars</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <section>
+            <h1> Find Your Dream Car</h1>
+        </section>
+        <section class="filter-engin">
+            <form>
+                <!-- إدخال رقم -->
+                <label for="car-price">Price</label>
+                <input type="range" id="car-price" name="car-price" min="1000000" max="10000000" step="100000"
+                    value="1000000" oninput="priceOutput.value = this.value">
+                <output id="priceOutput">1000000</output>
+
+
+                <!-- نوع السيارة 
+                <label for="car-type">Car Type : </label>-->
+                <select id="car-type" name="car-type" required>
+                    <option value=""> Car Type </option>
+                    <option value="toyota">Marseds</option>
+                    <option value="nissan">Porsche</option>
+                    <option value="bmw">BMW</option>
+                </select>
+
+                <!-- سنة الموديل 
+                <label for="car-year">Model Year</label>-->
+                <select id="car-model" name="car-year">
+                    <option value="">Model Year</option>
+                    <option>2025</option>
+                    <option>2024</option>
+                    <option>2023</option>
+                    <option>2022</option>
+                    <option>2021</option>
+                </select>
+
+
+                <!-- حالة السيارة 
+                <label> Car status</label>-->
+                <input type="radio" id="new" name="condition" value="new" required>
+                <label for="new">New</label>
+
+                <input type="radio" id="used" name="condition" value="used">
+                <label for="used">Used</label>
+
+                <button type="submit" id="button">Search</button>
+            </form>
+        </section>
+    </header>
+
+    <main>
+        <section class="browse">
+            <h1>Browse By Type</h1>
+
+            <section class="icon">
+                <img src="assets/icon.png" alt="BMW Icon">
+                <p>BMW</p>
+                <a href="bmw.html" class="btn">Explore</a>
+            </section>
+
+            <section class="icon">
+                <img src="assets/icon.png" alt="Porsche Icon">
+                <p>Porsche</p>
+                <a href="porsche.html" class="btn">Explore</a>
+            </section>
+
+            <section class="icon">
+                <img src="assets/icon.png" alt="Mercedes Icon">
+                <p>Mercedes</p>
+                <a href="#" class="btn">Explore</a>
+            </section>
+
+            <section class="icon">
+                <img src="assets/icon.png" alt="Mercedes Icon">
+                <p>Ferary</p>
+                <a href="#" class="btn">Explore</a>
+            </section>
+
+            <section class="icon">
+                <img src="assets/icon.png" alt="Mercedes Icon">
+                <p>Nessain</p>
+                <a href="#" class="btn">Explore</a>
+            </section>
+
+            <section class="icon">
+                <img src="assets/icon.png" alt="Mercedes Icon">
+                <p>MG</p>
+                <a href="#" class="btn">Explore</a>
+            </section>
+
+        </section>
+
+        <section>
+            <span class="buy">
+                <p>Are You want to sell a car</p>
+                <a href="#" class="btn-1">SELL</a>
+            </span>
+            <span class="sell">
+                <p>Are You lookig for a new car</p>
+                <a href="#" class="btn-1">BUY</a>
+            </span>
+        </section>
+    </main>
+
+    <footer>
+        <section>
+            <p class="txt"> THE MOST SEARCHED CARS </p>
+            <Secttion>
+
+                <div class="card" style="width: 18rem;">
+                    <img src="assets/header.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">
+                            Some quick example text to build on the card title and make up the bulk ofthe card’s content.
+                        </p>
+                        <a href="#" class="btn btn-primary">View</a>
+                    </div>
+                </div>
+
+                <div class="card" style="width: 18rem;">
+                    <img src="assets/img1.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">
+                            Some quick example text to build on the card title and make up the bulk of the card’s content.
+                        </p>
+                        <a href="#" class="btn btn-primary">View</a>
+                    </div>
+                </div>
+
+                <div class="card" style="width: 18rem;">
+                    <img src="assets/img2.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">
+                            Some quick example text to build on the card title and make up the bulk ofthe card’s content.
+                        </p>
+                        <a href="#" class="btn btn-primary">View</a>
+                    </div>
+                </div>
+
+                <div class="card" style="width: 18rem;">
+                    <img src="assets/img3.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">
+                            Some quick example text to build on the card title and make up the bulk of the card’s content.
+                        </p>
+                        <a href="#" class="btn btn-primary">View</a>
+                    </div>
+                </div>
+
+                
+            </Secttion>
+        </section>
+    </footer>
+
+</body>
+
+</html>
